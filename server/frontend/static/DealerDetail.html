@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Toyota of Manhattan - Details</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        .sentiment-positive { border-left: 5px solid #198754; }
+        .sentiment-neutral { border-left: 5px solid #0dcaf0; }
+    </style>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Cars Dealership</a>
+            <span class="navbar-text text-white ms-auto">Welcome, admin</span>
+        </div>
+    </nav>
+
+    <div class="container my-5" style="max-width: 800px;">
+        <div id="dealer-detail-section">
+            <div class="card p-4 shadow-sm mb-4 bg-white">
+                <h2 class="text-primary">Toyota of Manhattan</h2>
+                <p class="mb-1"><strong>Address:</strong> 640 W 58th St, New York, NY 10019</p>
+                <p class="text-muted">Premium Toyota branch serving the NYC metropolitan area.</p>
+                <button class="btn btn-success btn-sm w-25 mt-2" id="btn-go-to-review">Write a Review</button>
+            </div>
+
+            <h4 class="mb-3">Customer Reviews</h4>
+            <div class="card p-3 shadow-sm mb-3 sentiment-positive bg-white">
+                <h5>Alice Johnson <span class="badge bg-success float-end">Positive</span></h5>
+                <p class="mb-1 text-muted"><em>Purchased a Toyota Camry (2024) on 02/14/2026</em></p>
+                <p class="mb-0">"Excellent customer service and very transparent pricing!"</p>
+            </div>
+        </div>
+
+        <div id="post-review-section" style="display: none;">
+            <div class="card p-4 shadow-sm bg-white">
+                <h3 class="mb-4">Write a Review for Toyota of Manhattan</h3>
+                <form id="reviewForm">
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Your Review Text</label>
+                        <textarea class="form-control" rows="3" required>Fantastic services, the staff was extremely helpful and polite during my visit.</textarea>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" checked>
+                        <label class="form-check-label">Did you purchase a car from this dealer?</label>
+                    </div>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label">Car Make</label>
+                            <input type="text" class="form-control" value="Toyota">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Car Model</label>
+                            <input type="text" class="form-control" value="RAV4">
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-primary" id="btn-submit-review">Submit Review</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="success-section" style="display: none;">
+            <div class="alert alert-success p-5 text-center shadow-sm" role="alert">
+                <h4 class="alert-heading mb-3">✔ Review Submitted Successfully!</h4>
+                <p class="mb-4">Thank you for sharing your feedback. Your review has been processed and sentiment analysis has been completed.</p>
+                <hr>
+                <p class="mb-0 mt-3"><a href="#" class="btn btn-outline-success">Back to Dealership</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

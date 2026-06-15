@@ -1,4 +1,4 @@
-# Cars Dealership - Full-Stack Capstone Project
+Project name: fullstack_developer_capstone
 
 A responsive web application for a national car retailer in the U.S. enabling users to view dealership branches, read reviews, and submit sentiment-analyzed reviews.
 
